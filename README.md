@@ -92,7 +92,7 @@ You can cancel at any time; nothing half-finished is left behind.
 ### 5. The Log
 
 Click **Log** in the bar at the bottom to watch what the app is doing, step by
-step. When something goes wrong, yt-dlp's own words appear under the error.
+step. If something goes wrong, yt-dlp's own words appear under the error. (Often yt-dlp needing to be updated. click update yt-dlp in the bottom bar.)
 - You can keep using the app while it's open.
 - Drag its top edge to resize it.
 - **Copy** puts the whole log on the clipboard, for a bug report.
